@@ -2,9 +2,9 @@
 
 ## Rev A Design
 
-- [ ] Final schematic review
-- [ ] Final PCB review
-- [ ] Gerber inspection
+- [x] Final schematic review
+- [x] Final PCB review
+- [x] Gerber inspection
 - [ ] Order Rev A PCB
 
 ## Rev A Bring-Up
