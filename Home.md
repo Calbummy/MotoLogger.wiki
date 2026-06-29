@@ -20,11 +20,11 @@ Current focus:
 
 - [[System Overview|System-Overview]]
 - [[Hardware Overview|Hardware-Overview]]
-- [[Rev A Mainboard|Rev-A-Mainboard]]
+- [[Rev A Motherboard|Rev-A-Motherboard]]
 - [[Power System|Power-System]]
 - [[CAN Bus|CAN-Bus]]
 - [[Firmware Architecture|Firmware-Architecture]]
 - [[CAN Protocol|CAN-Protocol]]
 - [[Bring-Up Procedure|Bring-Up-Procedure]]
-- [[Testing Checklist|Testing-Checklist]]
+- [[Testing |Testing]]
 - [[Roadmap|Roadmap]]
