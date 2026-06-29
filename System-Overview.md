@@ -12,19 +12,4 @@ Motologger is a modular motorcycle telemetry system built around an ESP32-S3 mai
 
 ## System Block Diagram
 
-```text
-Motorcycle Battery
-        |
-        v
-Motologger Mainboard
-        |
-        +-- ESP32-S3
-        +-- microSD Card
-        +-- CAN Transceiver
-        +-- USB-C Debug/Programming
-        |
-        +-- CAN Bus
-              |
-              +-- IMU Module
-              +-- GPS Module
-              +-- Future Sensor Modules
+![alt](url)
