@@ -16,4 +16,4 @@ Track hardware, firmware, and documentation problems discovered during developme
 
 ## Design Notes for Rev B
 
-- TBD
+- Consider a switch to four-layer board from two layer to ensure proper power and signal integrity
