@@ -12,4 +12,5 @@ Motologger is a modular motorcycle telemetry system built around an ESP32-S3 mai
 
 ## System Block Diagram
 
-<img width="1024" height="768" alt="Motorcycle Datalogger Documentation" src="https://github.com/user-attachments/assets/5626b66e-1eb3-41cf-889e-aa521bd6a94f" />
+
+<img width="1024" height="768" alt="Motorcycle Datalogger Documentation (1)" src="https://github.com/user-attachments/assets/cb46a51f-4f51-4d32-b523-22a2dfbea534" />
