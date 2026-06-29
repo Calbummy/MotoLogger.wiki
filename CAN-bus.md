@@ -32,6 +32,4 @@ Expected resistance:
 |---|---|
 | CANH | Probe CAN high line |
 | CANL | Probe CAN low line |
-| CAN_TXD | ESP32 to transceiver logic signal |
-| CAN_RXD | Transceiver to ESP32 logic signal |
 | GND | Scope/DMM reference |
