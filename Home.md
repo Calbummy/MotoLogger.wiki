@@ -6,15 +6,14 @@ The system logs data from modular CAN-connected sensor boards, including IMU, GP
 
 ## Current Status
 
-Rev A mainboard is in prototype development.
+Rev A mainboard has been fabricated (via PCBWay) and is currently being hand-assembled. Firmware is largely complete and is being validated against the assembled hardware.
 
 Current focus:
 
-- Mainboard PCB bring-up
-- ESP32-S3 firmware setup
-- microSD CSV logging
-- CAN bus communication
-- IMU and GPS sensor module integration
+Hand-assembling Rev A mainboard (SMD soldering, ESP32-S3-WROOM module)
+Power stage bring-up (12V automotive input, fuse/TVS/Schottky protection, 5V/3.3V regulation)
+Validating CAN transceiver and microSD SPI logging against assembled hardware
+IMU and GPS sensor module integration (pending mainboard bring-up)
 
 ## Quick Links
 
