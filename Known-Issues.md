@@ -7,6 +7,7 @@ Track hardware, firmware, and documentation problems discovered during developme
 | Issue | Area | Severity | Notes |
 |---|---|---|---|
 | USB-C Not Anchoring | Hardware | High | USB-C port is inop until REV B with better receptacle and footprint (Needs to accommodate thicker PCB) |
+|GPIO46 is populated and prevents boot mode switching for ESP32 | Hardware | Medium | GPIO46 is a unused LED indicator path so removing that function to allow for proper boot mode switching is a non-issue however is needs to be corrected for REV B |
 
 ## Fixed Issues
 
