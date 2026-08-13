@@ -6,7 +6,7 @@ Track hardware, firmware, and documentation problems discovered during developme
 
 | Issue | Area | Severity | Notes |
 |---|---|---|---|
-| TBD | TBD | TBD | TBD |
+
 
 ## Fixed Issues
 
@@ -16,4 +16,15 @@ Track hardware, firmware, and documentation problems discovered during developme
 
 ## Design Notes for Rev B
 
-- Consider a switch to four-layer board from two layer to ensure proper power and signal integrity
+- Switch to a four-layer board from two layers to ensure proper power and signal integrity
+- Switch to an alternate USB-C footprint that won't have connection and anchoring issues, or switch to a UART connection style
+- Add enable reset switch to remove need for jumper wire to GND
+- Add backup pins for UART in case USB-C is inop
+- Remove or increase size of Common Mode Choke footprint for easier jumper use
+- Add indicator LEDs for Enable, Boot, and active ESP32 mode
+- Remove header item attached to GPIO46 to prevent boot mode switching issues
+- Label Test Points on silkscreen
+- Switch all test pads to test pins for easier scope access
+- Add screw header connection option for alternate 12V input
+- Flip microSD port to correct side and replace with a microSD port that is easier to hand-solder
+- Consolidate passive parts to one or two brands for easier acquisition
