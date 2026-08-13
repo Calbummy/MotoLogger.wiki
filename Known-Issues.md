@@ -6,7 +6,7 @@ Track hardware, firmware, and documentation problems discovered during developme
 
 | Issue | Area | Severity | Notes |
 |---|---|---|---|
-
+| USB-C Not Anchoring | Hardware | High | USB-C port is inop until REV B with better receptacle and footprint (Needs to accommodate thicker PCB) |
 
 ## Fixed Issues
 
