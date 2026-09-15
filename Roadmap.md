@@ -5,25 +5,25 @@
 - [x] Final schematic review
 - [x] Final PCB review
 - [x] Gerber inspection
-- [ ] Order Rev A PCB
+- [x] Order Rev A PCB
 
 ## Rev A Bring-Up
 
-- [ ] Assemble power section
-- [ ] Test 12 V to 5 V
-- [ ] Test 5 V to 3.3 V
+- [x] Assemble power section
+- [x] Test 12 V to 5 V
+- [x] Test 5 V to 3.3 V
 - [ ] Confirm USB programming
-- [ ] Confirm ESP32 boot
+- [x] Confirm ESP32 boot
 - [ ] Confirm SD logging
 - [ ] Confirm CAN communication
 
 ## Firmware MVP
 
-- [ ] Serial debug
-- [ ] SD logging
-- [ ] Raw CAN logging
+- [x] Serial debug
+- [x] SD logging
+- [x] Raw CAN logging
 - [ ] Timestamp system
-- [ ] Basic packet parser
+- [x] Basic packet parser
 
 ## Sensor Modules
 
